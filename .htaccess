@@ -1,0 +1,4 @@
+RewriteEngine On
+
+RewriteCond %{REQUEST_URI} !^/mvc/public/
+RewriteRule ^mvc/(.*)$ /mvc/public/index.php [L,QSA]
